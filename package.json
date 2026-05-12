@@ -1,0 +1,19 @@
+{
+  "name": "easy-sum",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "An easy tool to just sum numbers",
+  "main": "index.tx",
+  "scripts": {
+    "start": "tsx index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "p89l0",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.7.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {}
+}
